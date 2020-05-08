@@ -16,10 +16,26 @@
 > _/log_
 
 -Moderator command to query logs
+
+
+***
+
+
 > _/record_
 
 -Admin command to turn logger on or off for certain things
-> _/rollback_
+
+***
+
+> _Usage: /rollback [-c playername] [-t time] [-r radius]_
+
+| Arguments | Format            | Example                                 |
+| --------- | ----------------- | --------------------------------------- |
+| -c        | playername        | -c Pixeldroid (Player named Pixeldroid) |
+| -t        | ss_mm_hh_DD_MM_YY | -t 2_0_2 (2 hrs & 2 secs)               |
+| -r        | integer           | -r 20 (20 blocks radius)                |
+
+More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
 
 -Admin command to rollback the whole server or a specific area
 
