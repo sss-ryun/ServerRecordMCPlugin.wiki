@@ -37,6 +37,8 @@
 
 More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
 
+FULL DETAILS AT [Documentation](https://github.com/PixeldroidOF/ServerRecordMCPlugin/wiki/Rollback-Command)
+
 -Admin command to rollback the whole server or a specific area
 
 ## Permissions:
