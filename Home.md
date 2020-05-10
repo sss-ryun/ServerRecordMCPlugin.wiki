@@ -35,7 +35,7 @@
 | -t        | ss_mm_hh_dd_MM_yy | -t 2_0_2 (2 hrs & 2 secs)               |
 | -r        | integer           | -r 20 (20 blocks radius)                |
 
-More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) and [SimpleDataFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 
 FULL DETAILS AT [Documentation](https://github.com/PixeldroidOF/ServerRecordMCPlugin/wiki/Rollback-Command)
 
