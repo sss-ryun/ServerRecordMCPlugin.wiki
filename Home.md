@@ -32,7 +32,7 @@
 | Arguments | Format            | Example                                 |
 | --------- | ----------------- | --------------------------------------- |
 | -c        | playername        | -c Pixeldroid (Player named Pixeldroid) |
-| -t        | ss_mm_hh_DD_MM_YY | -t 2_0_2 (2 hrs & 2 secs)               |
+| -t        | ss_mm_hh_dd_MM_yy | -t 2_0_2 (2 hrs & 2 secs)               |
 | -r        | integer           | -r 20 (20 blocks radius)                |
 
 More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
