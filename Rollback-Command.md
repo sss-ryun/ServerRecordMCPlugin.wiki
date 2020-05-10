@@ -8,7 +8,7 @@
 | Time   | -t        | ss_mm_hh_DD_MM_YY | -t 2_0_2 (2 hrs & 2 secs)               |
 | Radius | -r        | integer           | -r 20 (20 blocks radius)                |
 
-More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+More info for -t at [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) and [SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 
 **_The order of the arguments doesn't matter at all._**
 
